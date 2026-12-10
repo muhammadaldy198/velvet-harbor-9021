@@ -6,6 +6,10 @@
 
 Program that writes /output/entry.txt containing one repeated mom line about her prayer beads.
 
+The program creates the output folder when it is missing.
+It writes the sentence once in UTF-8 without a trailing newline.
+Running the program again produces exactly the same bytes.
+
 ## Run it
 
 ```sh

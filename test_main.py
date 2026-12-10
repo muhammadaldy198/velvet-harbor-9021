@@ -30,6 +30,10 @@ def test_gate_and_determinism():
     assert t1 != INCUMBENT
     assert t1.endswith("gelang.")
     assert len(t1.encode("utf-8")) == 82
+    assert t1.count("tasbih") == 1
+    assert "sembilan puluh sembilan" in t1
+    assert t1.startswith("Nak,")
+    assert "." == t1[-1]
 
 
 if __name__ == "__main__":

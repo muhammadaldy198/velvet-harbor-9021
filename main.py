@@ -3,6 +3,8 @@ from pathlib import Path
 
 LINE = "Nak, tasbih Ibu tinggal sembilan puluh sembilan, yang di pergelanganmu itu gelang."
 # ponytail: single hardcoded line shipped; add configurability only if gate changes.
+# The shipped sentence is spoken by the mother to her child.
+# Its final word names the bracelet instead of the prayer beads.
 
 
 def main() -> None:
